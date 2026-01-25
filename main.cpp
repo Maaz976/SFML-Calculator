@@ -133,7 +133,7 @@ std::vector<Button> drawButtons(sf::Font& font)
     }
 
     // trig buttons (match your handler labels)
-    std::vector<std::string> trigs = { "sin()", "cos()", "tan()" };
+    std::vector<std::string> trigs = { "sin( )", "cos( )", "tan( )" };
     float trigX = opX + btnSize.x + 20.f;
     float trigY = startY;
     for (const auto &t : trigs)
